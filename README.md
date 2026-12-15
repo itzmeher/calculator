@@ -34,6 +34,11 @@ A simple, interactive calculator built using HTML, CSS and JavaScript as part of
 1. Clone this repository.
 2. Open `index.html` in your browser.
 3. Start calculating!
+## Screenshot
+
+![Calculator Screenshot](calculator.png)
+
+   
 
 ## Author
 
